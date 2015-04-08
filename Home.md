@@ -36,3 +36,28 @@ Zimbra Connect for SharePoint supports both Windows and Forms Authentication. Re
 - In Forms Authentication, the user enters those values directly when they join a community.
 - In SAML Authentication, the user signs into SharePoint with Social credentials.
 - In OAuth, users will sign in with SharePoint 2013 or Office 365 credentials.
+
+> Please note SharePoint Forms Base Authentication is not supported.
+
+##Set up SQL script for Profile Sync
+
+The Profile Sync feature uses a table in the database to store information. Please run the SharePointSync.sql file located in the SqlScripts folder of the Zimbra Connect for SharePoint kit.
+
+##Deploy files to Zimbra Social
+
+Copy the contents of the Web folder located in the Zimbra Connect for SharePoint kit to the Zimbra Social site's Web directory. 
+
+The Job Service also requires a copy of the DLL files below. These are located in the bin folder of the SharePoint install package.
+
+- Microsoft.IdentityModel.dll
+- Microsoft.IdentityModel.Extensions.dll
+- Microsoft.SharePoint.Client.dll
+- Microsoft.SharePoint.Client.Runtime.dll
+- Microsoft.SharePoint.Client.Taxonomy.dll
+- MSOIDCLIL.DLL
+- Telligent.Evolution.Extensions.SharePoint.Client.dll
+- Telligent.Evolution.Extensions.SharePoint.Components.dll
+- Telligent.Evolution.Extensions.SharePoint.IdentityProvider.dll
+- Telligent.Evolution.Extensions.SharePoint.IntegrationManager.dll
+- Telligent.Evolution.Extensions.SharePoint.ProfileSync.dll
+- Telligent.Evolution.Extensions.SharePoint.WebServices.dll
