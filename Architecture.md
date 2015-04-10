@@ -32,9 +32,9 @@ Zimbra Connect for SharePoint uses SharePoint's Client Side Object Model for mak
 
 Upon creation, Lists and Libraries will be set to inherit permissions and can be modified by the SharePoint Site Collection admin in SharePoint. The ListCreationInformation class contains the following properties:
 
-- Title: Passed in via our SharePoint.Client.Api.Version1.SPListCreateOptions class.
-- Description: Passed in via our SharePoint.Client.Api.Version1.SPListCreateOptions class.
-- TemplateType: Set by Microsoft.SharePoint.Client.ListTemplateType.DocumentLibrary.
+- Title: Passed in via SharePoint.Client.Api.Version1.SPListCreateOptions
+- Description: Passed in via SharePoint.Client.Api.Version1.SPListCreateOptions
+- TemplateType: Set by SharePoint.Client.ListTemplateType.DocumentLibrary.
 
 `Microsoft.SharePoint.Client.ListCreationInformation.ListCreationInformation`
 
