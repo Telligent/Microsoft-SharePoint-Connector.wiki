@@ -49,7 +49,7 @@ Setting permissions for documents and folders is supported through the Document 
 
 When updating permissions, a RoleDefinitionBindingCollection object is created, and new role definitions are added. Then either the Microsoft.SharePoint.Client.Group or Microsoft.SharePoint.Client.User is added to the List's RoleAssignments.
 
-`Microsoft.SharePoint.Client.RoleDefinitionBindingCollection.RoleDefinitionBindingCollection`
+`Microsoft.SharePoint.Client.RoleDefinitionBindingCollection`
 
 #### Application programming interface
 
