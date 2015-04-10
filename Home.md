@@ -1,6 +1,6 @@
 ## Overview
 
-This package provides integration between Microsoft SharePoint 2010, 2013, Office 365 and Zimbra Social. These instructions apply to Zimbra Connect for Microsoft SharePoint release v 4.1.116.39085 or higher.
+This package provides integration between Microsoft SharePoint 2010, 2013, Office 365 and Zimbra Social. 
 
 ##Changes in this release
 
@@ -30,7 +30,7 @@ Minimum SharePoint requirements:
 
 ##Authentication
 
-Zimbra Connect for SharePoint supports both Windows and Forms Authentication. Regardless of the authentication mode, you must ensure both the user name and email address match on both sides of the integration. Zimbra Social sets user names and email addresses differently based on the authentication mode:
+The Microsoft SharePoint Connector supports both Windows and Forms Authentication. Regardless of the authentication mode, you must ensure both the user name and email address match on both sides of the integration. Zimbra Social sets user names and email addresses differently based on the authentication mode:
 
 - In Windows Authentication, the username and email fields are populated by the Active Directory.
 - In Forms Authentication, the user enters those values directly when they join a community.
@@ -41,11 +41,11 @@ Zimbra Connect for SharePoint supports both Windows and Forms Authentication. Re
 
 ##Set up SQL script for Profile Sync
 
-The Profile Sync feature uses a table in the database to store information. Please run the SharePointSync.sql file located in the SqlScripts folder of the Zimbra Connect for SharePoint kit.
+The Profile Sync feature uses a table in the database to store information. Please run the SharePointSync.sql file located in the SqlScripts folder found in *src/Setup/InstallScript*.
 
 ##Deploy files to Zimbra Social
 
-Copy the contents of the Web folder located in the Zimbra Connect for SharePoint kit to the Zimbra Social site's Web directory. 
+Copy the contents of the *builds* folder to the Zimbra Social site's Web directory. 
 
 The Job Service also requires a copy of the DLL files below. These are located in the bin folder of the SharePoint install package.
 
