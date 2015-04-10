@@ -26,7 +26,7 @@ When the ExecuteQuery method is called, the ExecutingWebRequest event is trigger
 
 #### Permission levels
 
-Zimbra Connect for SharePoint uses SharePoint's Client Side Object Model for making API calls. This allows us to respect permissions from SharePoint based on the authentication used.
+The Microsoft SharePoint Connector uses SharePoint's Client Side Object Model for making API calls. This allows us to respect permissions from SharePoint based on the authentication used.
 
 **Sites and Lists**
 
