@@ -30,11 +30,13 @@ Zimbra Connect for SharePoint uses SharePoint's Client Side Object Model for mak
 
 **Sites and Lists**
 
-Upon creation, Lists and Libraries will be set to inherit permissions and can be modified by the SharePoint Site Collection admin in SharePoint. The Microsoft.SharePoint.Client.ListCreationInformation.ListCreationInformation class contains the following properties:
+Upon creation, Lists and Libraries will be set to inherit permissions and can be modified by the SharePoint Site Collection admin in SharePoint. The ListCreationInformation class contains the following properties:
 
-- Title: The Title passed in via our Telligent.Evolution.Extensions.SharePoint.Client.Api.Version1.SPListCreateOptions class.
-- Description: The Description passed in via our Telligent.Evolution.Extensions.SharePoint.Client.Api.Version1.SPListCreateOptions class.
+- Title: The Title passed in via our SharePoint.Client.Api.Version1.SPListCreateOptions class.
+- Description: The Description passed in via our SharePoint.Client.Api.Version1.SPListCreateOptions class.
 - TemplateType: Set by Microsoft.SharePoint.Client.ListTemplateType.DocumentLibrary.
+
+`Microsoft.SharePoint.Client.ListCreationInformation.ListCreationInformation`
 
 **Content**
 
@@ -45,7 +47,9 @@ Setting permissions for documents and folders is supported through the Document 
 - RoleDefinitionBindings > Name
 - RoleDefinitionBindings > Description
 
-When updating permissions, a Microsoft.SharePoint.Client.RoleDefinitionBindingCollection.RoleDefinitionBindingCollection object is created, and new role definitions are added. Then either the Microsoft.SharePoint.Client.Group or Microsoft.SharePoint.Client.User is added to the List's RoleAssignments.
+When updating permissions, a RoleDefinitionBindingCollection object is created, and new role definitions are added. Then either the Microsoft.SharePoint.Client.Group or Microsoft.SharePoint.Client.User is added to the List's RoleAssignments.
+
+`Microsoft.SharePoint.Client.RoleDefinitionBindingCollection.RoleDefinitionBindingCollection`
 
 #### Application programming interface
 
