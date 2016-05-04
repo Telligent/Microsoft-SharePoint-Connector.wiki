@@ -8,6 +8,8 @@ The ClientContext ExecuteQuery method is called without setting any credentials.
 
 **Service Account**
 
+NOTE:  This configuration is meant for development and local testing only and is not supported for use in a production implementation.
+
 The ClientContext.Credentials property is set with the user name, password and domain stored in the Integration Manager plugin before calling the ExecuteQuery method.
 
 **Windows**
