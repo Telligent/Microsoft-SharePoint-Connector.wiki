@@ -52,7 +52,7 @@ For testing purposes you may disable https for OAuth.
     $serviceConfig.AllowOAuthOverHttp = $true
     $serviceConfig.Update()
 
-The following Powershell commands should be run in sections and copy and pasted. Make sure they run properly before continuing.
+The following Powershell commands should be run in sections then copy and pasted. Make sure the commands execute properly before continuing.
 
 ### Load Modules
 
@@ -64,21 +64,21 @@ The following Powershell commands should be run in sections and copy and pasted.
 
 ### Setup Remoting
 
-Run `enable-psremoting` first and enter 'Y' at prompts before continuing.
+Run `enable-psremoting` first, then enter 'Y' at the prompts before continuing.
 
 	enable-psremoting	
 	new-pssession
 
 ### Login to your SharePoint Online tenant
 
-Run `$cred=Get-Credential` first and wait for the credentials dialog box. Enter your SharePoint Online admin login here.
+Run `$cred=Get-Credential` first, then wait for the credentials dialog box. Enter your SharePoint Online admin login here.
 
 	$cred=Get-Credential
 	Connect-MsolService -Credential $cred
 
 ### Update the settings of the SharePoint security token service (STS) identity provider
 
-Make sure you have a valid certificate located on your machine. Copy the paths and replace the values in the variables below along with the password.
+Make sure you have a valid SSL certificate located on your machine. Copy the paths and replace the values in the variables below along with the password.
 
 	$pfxPath = "<path to replacement certificate (.pfx file)>"
 	$pfxPass = "<certificate password>"
@@ -86,7 +86,7 @@ Make sure you have a valid certificate located on your machine. Copy the paths a
 	$stsCertificate = New-Object System.Security.Cryptography.X509Certificates.X509Certificate2 $pfxPath, $pfxPass, 20
 	Set-SPSecurityTokenServiceConfig -ImportSigningCertificate $stsCertificate
 
-After `Set-SPSecurityTokenServiceConfig -ImportSigningCertificate $stsCertificate` enter 'Y' at the prompt. 
+After running `Set-SPSecurityTokenServiceConfig -ImportSigningCertificate $stsCertificate`, enter 'Y' at the prompt. 
 
 	certutil -addstore -enterprise -f -v root $cerPath
 	iisreset
@@ -151,27 +151,26 @@ To verify make sure the output of the following commands are equal.
 Verify by running `Get-SPTrustedSecurityTokenIssuer`
 
 
-## Register App 
+## Register the Community App 
 
 + Register your Telligent app in SharePoint at http://your-sharepoint-url/_layouts/15/appregnew.aspx 
 + Click Generate for both Id and Secret
 + Add a Title, ex. "Telligent"
 + Add your domain name in the App Domain field.
-+ When registering the Redirect URI must include the type parameter as sharepoint.
-+ Sample URI: https://your-community-url/oauth?type=sharepoint
++ Enter the community URI including the path and query string shown: https://your-community-url/oauth?type=sharepoint
 + Copy the Client Id and Secret.
-+ Configure the SharePoint OAuth Client plugin and add the Client Id, Client Secret and SharePoint Url.
++ Repeat these steps for SharePoint Online but copy and paste the Id and Secret already generated.
 
 ![](./images/SPOAuth.png)
  
-Please note that the same app needs to be registered on the SharePoint online side as well. Copy and Paste all the information including the Id and Secret into the SharePoint online form. The Client Id and Client Secret must match on both on premises and online.
+Please note that the same app needs to be registered on the Office 365 side. Copy and Paste all the information including the Id and Secret into the SharePoint Online form. The Client Id and Client Secret must match for both on premises and online.
 
 ### Configure SharePoint Oauth Plugin
 
 The SharePoint OAuth Client plugin in your Community must be enabled in order to select the OAuth option.
 
 + Copy the Client Id from the app registration and enter into the OAuth Client plugin.
-+ Copy the Secret and paste it into the plugin as well.
++ Copy the Secret and paste it into the plugin.
 + Enter the SharePoint Url for your on premises SharePoint instance.
 
 ![](./images/SharePointOAuth.png)
