@@ -1,6 +1,8 @@
-# Configure hybrid sites for OAuth On Premises
+# Configure OAuth for SharePoint On Premises
 
-You must follow the steps below to configure SharePoint on premises with OAuth. A proxy to SharePoint Online or Office 365 will handle Active Directory users that are synchronized to Azure Active directory where Office 365 SharePoint manages authentication.  
+You must follow the steps below to configure SharePoint hybrid sites to allow OAuth on premises. 
+
+A proxy to SharePoint Online (Office 365) will handle Active Directory users that are synchronized to Azure Active directory where Office 365 manages authentication.  
 
 + [Configure Office 365 for SharePoint hybrid](https://technet.microsoft.com/en-us/library/mt125509.aspx)
 + [Set up SharePoint services for hybrid environments](https://technet.microsoft.com/en-us/library/dn957480.aspx)
