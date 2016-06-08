@@ -1,11 +1,11 @@
 ## Overview
 
-This package provides integration between Microsoft SharePoint 2010, 2013, Office 365 and Zimbra Social. 
+This package provides integration between Microsoft SharePoint 2010, 2013, Office 365 and Telligent.
 
 ##Changes in this release
 
 - Updated UI for 8.x
-- Improved SAML support for Zimbra Social Roles
+- Improved SAML support for Telligent Roles
 - Added SharePoint 2013/Office 365 OAuth support
 - Support for Managed Metadata/Taxonomy
 - Support for Drag and Drop in Document Libraries
@@ -18,7 +18,7 @@ This package has been developed and tested on the following platforms:
 - Microsoft SharePoint Server 2010
 - Microsoft SharePoint Server 2013
 - Microsoft Office 365
-- Zimbra release 8.x
+- Telligent release 8.x
 
 ##Requirements
 
@@ -30,7 +30,7 @@ Minimum SharePoint requirements:
 
 ##Authentication
 
-The Microsoft SharePoint Connector supports both Windows and Forms Authentication. Regardless of the authentication mode, you must ensure both the user name and email address match on both sides of the integration. Zimbra Social sets user names and email addresses differently based on the authentication mode:
+The Microsoft SharePoint Connector supports both Windows and Forms Authentication. Regardless of the authentication mode, you must ensure both the user name and email address match on both sides of the integration. Telligent sets user names and email addresses differently based on the authentication mode:
 
 - In Windows Authentication, the username and email fields are populated by the Active Directory.
 - In Forms Authentication, the user enters those values directly when they join a community.
@@ -43,9 +43,9 @@ The Microsoft SharePoint Connector supports both Windows and Forms Authenticatio
 
 The Profile Sync feature uses a table in the database to store information. Please run the SharePointSync.sql file located in the SqlScripts folder found in *src/Setup/InstallScript*.
 
-##Deploy files to Zimbra Social
+##Deploy files to Telligent
 
-Copy the contents of the *builds* folder to the Zimbra Social site's Web directory. 
+Copy the contents of the *builds* folder to the Telligent site's Web directory. 
 
 The Job Service also requires a copy of the DLL files below. These are located in the bin folder of the SharePoint install package.
 

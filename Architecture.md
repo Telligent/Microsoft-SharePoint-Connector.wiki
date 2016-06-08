@@ -14,13 +14,13 @@ The ClientContext.Credentials property is set with the user name, password and d
 
 **Windows**
 
-Windows Authentication uses System.Security.Principal.WindowsIdentity to impersonate the Windows logged on user. 
+Windows Authentication uses System.Security.Principal.WindowsIdentity to impersonate the Windows logged on user.
 
 **SAML**
 
 When the ExecuteQuery method is called, the ExecutingWebRequest event is triggered. During this event, the FedAuth cookie is added to the header.  
 
-SAML Authentication requires Zimbra Social as a Trusted Identity Provider in SharePoint; please see SAML Authentication Plugin.
+SAML Authentication requires Telligent as a Trusted Identity Provider in SharePoint; please see SAML Authentication Plugin.
 
 **OAuth**
 
@@ -59,7 +59,7 @@ All APIs go through a ClientContext wrapper called SPContext. This is what allow
 
 **Widget API**
 
-Widget APIs are extensions used in our widgets and the full documentation can be found in the SharePoint category under Widget Studio > Manage Widgets > Developer Tools > API Documentation. 
+Widget APIs are extensions used in our widgets and the full documentation can be found in the SharePoint category under Widget Studio > Manage Widgets > Developer Tools > API Documentation.
 
 **In-Process API**
 
@@ -133,7 +133,7 @@ The In-Process API can be used for extending the integration by creating new plu
 - GetInheritance
 - RestInheritance
 
-**SharePointUrls** Returns Urls in the Zimbra context.
+**SharePointUrls** Returns Urls in the Telligent context.
 
 - Current
 - Library

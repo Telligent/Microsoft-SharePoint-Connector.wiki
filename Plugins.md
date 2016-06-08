@@ -12,7 +12,7 @@ Handles configuration allowing for multiple SharePoint Site Collection support a
 
 **SharePoint User Profile Sync**
 
-Allows both applications to sync user profiles either from Zimbra to SharePoint or vice versa.
+Allows both applications to sync user profiles either from Telligent to SharePoint or vice versa.
 
 **SharePoint SAML Authentication**
 
